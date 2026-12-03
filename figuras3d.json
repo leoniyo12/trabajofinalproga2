@@ -1,0 +1,14 @@
+[
+    {
+        "catFig": "etc",
+        "idFig": "carrorobot1",
+        "nomFig": "robot_de_carreras",
+        "precioFig": 100.0
+    },
+    {
+        "catFig": "Escultura",
+        "idFig": "personaje1",
+        "nomFig": "megamam",
+        "precioFig": 200.0
+    }
+]

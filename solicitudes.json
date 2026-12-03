@@ -53,5 +53,16 @@
         "nomCli": "leonelllll",
         "nomPieza": "aranarobot12.stl ",
         "relleno": "60"
+    },
+    {
+        "apeCli": "munoz",
+        "cantidad": "70",
+        "color": "ROJO",
+        "correoCli": "leonel@gmail.com",
+        "idSol": "sol1",
+        "material": "PLA",
+        "nomCli": "leonel",
+        "nomPieza": "pataderobot",
+        "relleno": "50"
     }
 ]
