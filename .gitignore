@@ -1,0 +1,4 @@
+# Binarios compilados
+main
+*.o
+*.out

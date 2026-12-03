@@ -1,0 +1,57 @@
+[
+    {
+        "apeCli": "munoz",
+        "cantidad": "5",
+        "color": "ROJO",
+        "correoCli": "leoo12@gmail.com",
+        "idSol": "sol123",
+        "material": "PLA",
+        "nomCli": "leonelmunoz",
+        "nomPieza": "engranaje15.stl",
+        "relleno": "50"
+    },
+    {
+        "apeCli": "munoz",
+        "cantidad": "5",
+        "color": "AMARILLO",
+        "correoCli": "leonel@gmail.com",
+        "idSol": "sol1234",
+        "material": "TPU",
+        "nomCli": "leonel",
+        "nomPieza": "engranje100.stl",
+        "relleno": "50"
+    },
+    {
+        "apeCli": "cari",
+        "cantidad": "20",
+        "color": "ROJO",
+        "correoCli": "patito12@est.com",
+        "idSol": "SOL4",
+        "material": "ABS",
+        "nomCli": "alejandro",
+        "nomPieza": "patamecanica.stl",
+        "relleno": "100"
+    },
+    {
+        "apeCli": "munoz",
+        "cantidad": "100",
+        "color": "ROJO",
+        "correoCli": "leonel@gmail.com",
+        "idSol": "SOL123",
+        "material": "PLA",
+        "nomCli": "LEONEL",
+        "nomPieza": "patarobotica.stl",
+        "relleno": "60"
+    },
+    {
+        "apeCli": "munozzzzzz",
+        "cantidad": "100",
+        "color": "ROJO",
+        "correoCli": "leonelll@gmail.com",
+        "idSol": "sol13",
+        "material": "ABS",
+        "nomCli": "leonelllll",
+        "nomPieza": "aranarobot12.stl ",
+        "relleno": "60"
+    }
+]
